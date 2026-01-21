@@ -1,0 +1,13 @@
+{
+  "name": "week1-vulnerable-xss",
+  "version": "1.0.0",
+  "description": "Vulnerable guestbook application demonstrating XSS",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["xss", "security", "vulnerable"],
+  "author": "",
+  "license": "MIT"
+}

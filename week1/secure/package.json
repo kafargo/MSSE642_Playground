@@ -1,0 +1,13 @@
+{
+  "name": "week1-secure-xss",
+  "version": "1.0.0",
+  "description": "Secure guestbook application demonstrating XSS prevention",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["xss", "security", "secure"],
+  "author": "",
+  "license": "MIT"
+}
