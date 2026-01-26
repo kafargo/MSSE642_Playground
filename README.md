@@ -28,6 +28,7 @@ Every directory typically contains:
 ## Assignments
 
 [Week 1](./week1)
+[Week 2](./week2)
 
 ## Important Notes
 
