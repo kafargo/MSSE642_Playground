@@ -1,0 +1,9 @@
+services:
+  vulnerable-crypto:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=development
+    stdin_open: true
+    tty: true

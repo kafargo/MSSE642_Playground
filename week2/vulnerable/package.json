@@ -1,0 +1,13 @@
+{
+  "name": "week2-vulnerable",
+  "version": "1.0.0",
+  "description": "Vulnerable cryptographic implementation demo",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["security", "cryptography", "vulnerable", "education"],
+  "author": "",
+  "license": "MIT"
+}

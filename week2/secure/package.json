@@ -1,0 +1,13 @@
+{
+  "name": "week2-secure",
+  "version": "1.0.0",
+  "description": "Secure cryptographic implementation demo",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["security", "cryptography", "secure", "education"],
+  "author": "",
+  "license": "MIT"
+}
