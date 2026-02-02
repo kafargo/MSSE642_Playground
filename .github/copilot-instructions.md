@@ -29,6 +29,8 @@ applyTo: "**/*.js, **/*.mjs, **/*.cjs"
 ## Documentation
 
 - When adding new features or making significant changes, update the README.md file where necessary
+- Update the links to 'Week' in the readme after adding new weeks
+- All weeks should follow the same format and structure
 
 ## User interactions
 

@@ -1,0 +1,13 @@
+{
+  "name": "week3-vulnerable",
+  "version": "1.0.0",
+  "description": "Broken Access Control - Vulnerable Implementation",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["security", "owasp", "access-control"],
+  "author": "",
+  "license": "MIT"
+}
