@@ -1,0 +1,13 @@
+{
+  "name": "week4-secure",
+  "version": "1.0.0",
+  "description": "Security Logging and Alerting Failures - Secure Implementation",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["security", "owasp", "logging", "alerting"],
+  "author": "",
+  "license": "MIT"
+}
